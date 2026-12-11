@@ -1,0 +1,44 @@
+{
+  "hard_issues": [],
+  "warnings": [
+    "negation_zh 减少（非必要否定）：4 -> 2",
+    "hedge_zh 全部消失：1 -> 0"
+  ],
+  "numbers": {
+    "missing": [],
+    "added": []
+  },
+  "citations": {
+    "missing": [],
+    "added": []
+  },
+  "negation_zh": {
+    "original": 4,
+    "rewrite": 2,
+    "delta": -2,
+    "necessary": {
+      "original": 0,
+      "rewrite": 0
+    }
+  },
+  "negation_en": {
+    "original": 0,
+    "rewrite": 0,
+    "delta": 0,
+    "necessary": {
+      "original": 0,
+      "rewrite": 0
+    }
+  },
+  "hedge_zh": {
+    "original": 1,
+    "rewrite": 0,
+    "delta": -1
+  },
+  "hedge_en": {
+    "original": 0,
+    "rewrite": 0,
+    "delta": 0
+  },
+  "verdict": "pass"
+}
